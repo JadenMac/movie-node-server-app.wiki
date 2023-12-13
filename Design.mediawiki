@@ -1,2 +1,0 @@
-
-[UML class.pdf](https://github.com/JadenMac/movie-node-server-app/files/13664440/UML.class.pdf)
